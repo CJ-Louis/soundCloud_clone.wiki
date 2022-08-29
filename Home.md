@@ -22,11 +22,34 @@ inside of albums is a very similar story to songs, in fact the code for albums m
 All backend routes
 
 https://soundcloud-clone-by-cj.herokuapp.com/api/session
-https://soundcloud-clone-by-cj.herokuapp.com/
-https://soundcloud-clone-by-cj.herokuapp.com/
-https://soundcloud-clone-by-cj.herokuapp.com/
-https://soundcloud-clone-by-cj.herokuapp.com/
-https://soundcloud-clone-by-cj.herokuapp.com/
+
+https://soundcloud-clone-by-cj.herokuapp.com/api/users/:userId
+
+https://soundcloud-clone-by-cj.herokuapp.com/api/users/:userId/songs
+
+https://soundcloud-clone-by-cj.herokuapp.com/api/users/:userId/playlists
+
+https://soundcloud-clone-by-cj.herokuapp.com/api/songs
+
+https://soundcloud-clone-by-cj.herokuapp.com/api/songs/:songId
+
+https://soundcloud-clone-by-cj.herokuapp.com/api/songs/current
+
+https://soundcloud-clone-by-cj.herokuapp.com/api/songs/:songId/comments
+
+https://soundcloud-clone-by-cj.herokuapp.com/api/albums
+
+https://soundcloud-clone-by-cj.herokuapp.com/api/albums/current
+
+https://soundcloud-clone-by-cj.herokuapp.com/api/albums/:albumId
+
+https://soundcloud-clone-by-cj.herokuapp.com/api/playlists/current
+
+https://soundcloud-clone-by-cj.herokuapp.com/api/playlists/:playlistId
+
+https://soundcloud-clone-by-cj.herokuapp.com/api/artists/:userId/albums
+
+
 
 2.    You should have the following documentation in the Wiki of your GitHub repo by presentation day:
 o    Feature document outlining 2 MVP features as well as any additional features.
